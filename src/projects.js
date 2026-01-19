@@ -13,6 +13,9 @@ import weatherImg from "./assets/projectsImgs/weather.png"
 import notesImg from "./assets/projectsImgs/notes.png"
 import quotesImg from "./assets/projectsImgs/quotes.png"
 import bookMarkerImg from "./assets/projectsImgs/bookmaker.png"
+import attImg from "./assets/projectsImgs/att1.png"
+import attTwoImg from "./assets/projectsImgs/att2.png"
+
 
 
 export const projects = [
@@ -26,6 +29,18 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     category: "html",
     live: "https://fitsavvy.netlify.app/",
+    github: "",
+  },
+   {
+    id: "Emps-SystemHr",
+    title: "Emps-SystemHr",
+    image: attImg,
+    desc: "Fitness landing page with modern responsive design.",
+    fullDesc:
+      "Fit Savvy is a responsive fitness landing page built using HTML, CSS, and JavaScript with a clean UI and smooth navigation.",
+    tech: ["react"],
+    category: "react",
+    live: "https://emp-system-hr.vercel.app/",
     github: "",
   },
   {
@@ -71,7 +86,7 @@ export const projects = [
     desc: "Business landing page.",
     fullDesc:
       "Bailey is a business landing page built with HTML and CSS focusing on layout, typography, and responsiveness.",
-    tech: ["HTML", "CSS","Aos"],
+    tech: ["HTML", "CSS","Aos","bootstrap"],
     category: "html",
     live: "https://bailey-s-bakery.vercel.app/",
     github: "https://github.com/7oodaaa976/Bailey-sBakery",
@@ -95,7 +110,7 @@ export const projects = [
     desc: "Employees management UI.",
     fullDesc:
       "A front-end UI project for managing employees data with a focus on layout and JavaScript logic.",
-    tech: ["JavaScript"],
+    tech: ["JavaScript","bootstrap"],
     category: "js",
     live: "https://emps-mangement.vercel.app/",
     github: "https://github.com/7oodaaa976/empsSystem",
@@ -131,7 +146,7 @@ export const projects = [
     desc: "Cars showcase website.",
     fullDesc:
       "Mot Cars is a front-end website for showcasing cars with modern layout and responsive sections.",
-    tech: ["HTML", "CSS", "JavaScript"],
+    tech: ["HTML", "CSS", "JavaScript",'bootstrap'],
     category: "react",
     live: "https://mot-cars.vercel.app/",
     github: "https://github.com/7oodaaa976/MotCars",
@@ -179,7 +194,7 @@ export const projects = [
   desc: "Book management web application.",
   fullDesc:
     "Book Maker is a web application that allows users to add, manage, and organize books with a clean and user-friendly interface.",
-  tech: ["JavaScript", "HTML", "CSS"],
+  tech: ["JavaScript", "HTML", "CSS","bootstrap"],
   category: "js",
   live: "https://book-ma-ker.netlify.app/",
   github: "#"
